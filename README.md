@@ -17,4 +17,4 @@ This tool provides a structured framework:
 
 This tool aids an auditor, without substituting for judgement.
 
-· It needs the paper records to be checked by the auditor manually with the checklist provided in the appma
+· It needs the paper records to be checked by the auditor manually with the checklist provided in the app

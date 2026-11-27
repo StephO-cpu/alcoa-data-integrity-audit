@@ -15,6 +15,6 @@ This tool provides a structured framework:
 
 # Limitations
 
-This tool aids a human auditor, without substituting for human judgement.
+This tool aids an auditor, without substituting for judgement.
 
-· It needs the paper records to be checked by the auditor manually with the checklist provided in the app.
+· It needs the paper records to be checked by the auditor manually with the checklist provided in the appma
